@@ -1,18 +1,18 @@
 {
-  "t": 1762536228112,
-  "sampleSize": 800,
+  "t": 1796331019721,
+  "sampleSize": 300,
   "sma50": {
-    "above": 237,
-    "below": 467,
-    "counted": 704,
-    "abovePct": 33.66477272727273,
-    "belowPct": 66.33522727272727
+    "above": 77,
+    "below": 158,
+    "counted": 235,
+    "abovePct": 32.76595744680851,
+    "belowPct": 67.23404255319149
   },
   "sma200": {
-    "above": 373,
-    "below": 269,
-    "counted": 642,
-    "abovePct": 58.09968847352025,
-    "belowPct": 41.90031152647975
+    "above": 67,
+    "below": 145,
+    "counted": 212,
+    "abovePct": 31.60377358490566,
+    "belowPct": 68.39622641509435
   }
 }
